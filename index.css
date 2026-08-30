@@ -1,33 +1,16 @@
-.container {
-    height: 500px;
-    border: 5px solid black;
-    display: flex;
+body {
+  background-image: url("https://i.pinimg.com/736x/39/c7/1e/39c71e43cd06601a698edc75859dd674.jpg");
+  background-size: cover;
+  margin: 100px;
+  padding: 100px;
 }
 
-.flex {
-    display: flex;
-    flex-direction: row;
-    justify-content: space-evenly;
-    align-items: end;
-}
-
-.box-Green {
-    height: 100px;
-    width: 100px;
-    background-color: rgb(138, 236, 138);
-    
-}
-
-.box-Blue {
-    height: 100px;
-    width: 100px;
-    background-color: rgb(69, 69, 243);
-    
-}
-
-.box-Red {
-    height: 100px;
-    width: 100px;
-    background-color: rgb(224, 110, 110);
-    
+.scc,
+.pp,
+.rk {
+  front-size: 70px;
+  border-radius: 50px;
+  padding: 1rem 0.5rem;
+  margin: 0 0.5rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
 }
