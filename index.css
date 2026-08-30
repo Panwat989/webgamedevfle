@@ -1,0 +1,33 @@
+.container {
+    height: 500px;
+    border: 5px solid black;
+    display: flex;
+}
+
+.flex {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: end;
+}
+
+.box-Green {
+    height: 100px;
+    width: 100px;
+    background-color: rgb(138, 236, 138);
+    
+}
+
+.box-Blue {
+    height: 100px;
+    width: 100px;
+    background-color: rgb(69, 69, 243);
+    
+}
+
+.box-Red {
+    height: 100px;
+    width: 100px;
+    background-color: rgb(224, 110, 110);
+    
+}
